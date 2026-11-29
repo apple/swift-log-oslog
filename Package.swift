@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "OSLogHandler", targets: ["OSLogHandler"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/apple/swift-log.git", from: "1.6.0")
+        .package(url: "https://github.com/apple/swift-log.git", from: "1.13.0")
     ],
     targets: [
         .target(
