@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "OSLogBenchmarks",
     platforms: [
-        .macOS(.v13)
+        .macOS(.v15)
     ],
     dependencies: [
         // The parent package. It provides OSLogHandler and the Sensitivity API.
