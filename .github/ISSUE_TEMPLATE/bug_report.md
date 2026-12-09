@@ -18,6 +18,10 @@ _[what actually happened]_
 
 _[anything to help us reproducing the issue]_
 
+### Severity and impact
+
+_[how much the problem affects you and your users]_
+
 ### SwiftLog OSLog version/commit hash
 
 _[the SwiftLog OSLog tag/commit hash]_
